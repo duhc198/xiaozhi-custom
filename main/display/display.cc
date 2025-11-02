@@ -4,7 +4,7 @@
 #include <cstdlib>
 #include <cstring>
 #include <font_awesome.h>
-
+#include "lvgl.h" 
 #include "display.h"
 #include "board.h"
 #include "application.h"
@@ -22,6 +22,7 @@ Display::~Display() {
 
 void Display::SetStatus(const char* status) {
     ESP_LOGW(TAG, "SetStatus: %s", status);
+   
 }
 
 void Display::ShowNotification(const std::string &notification, int duration_ms) {

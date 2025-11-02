@@ -39,7 +39,6 @@ public:
     virtual Theme* GetTheme() { return current_theme_; }
     virtual void UpdateStatusBar(bool update_all = false);
     virtual void SetPowerSaveMode(bool on);
-
     inline int width() const { return width_; }
     inline int height() const { return height_; }
 
